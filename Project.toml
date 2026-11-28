@@ -1,0 +1,4 @@
+name = "BeatingAroundTheBush"
+uuid = "a86670a9-a40f-489c-bb8b-2447a78ac000"
+version = "0.1.0"
+authors = ["Thomas Bestvina <mail@thomasbestvina.dev>"]

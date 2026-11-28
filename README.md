@@ -72,9 +72,9 @@ The short version is:
 ## Truth Machine
 I won't put an explanation here, it might be fun to figure out on your own.
 This machine will occasionally fail for inputs of 0, and will iterate through unicode characters on 1. So technically speaking it is only a truth machine most of the time.
-#+BEGIN_SRC
+```
 #@>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>v*^>v{^^}^<v%^{@}
-#+END_SRC
+```
 
 ## Turing Completeness
 It is uncertain whether this language is turing complete, but it is extremely unlikely that it is, mainly because of the randomness.

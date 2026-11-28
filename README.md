@@ -82,7 +82,10 @@ in the case of 1, it is a leaf, so we skip past to },
 in the case of 0, it is not a leaf, so go up once to the root, then once again which exits the program
 ^{%*************************************************@} go back to root, we enter a loop because its not a leaf, remove all children, add 49 children to make a '1', print, we are not a leaf, so we repeat.
 ```
-
+The short version is:
+```
+#@>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>v*^>v{^^}^{%*************************************************@}
+```
 ## Turing Completeness
 Without randomness, it is likely turing complete, with, it is uncertain whether this language is turing complete, but it is extremely unlikely that it is, because in the worst case random scenarios, you likely cannot recover a program.
 

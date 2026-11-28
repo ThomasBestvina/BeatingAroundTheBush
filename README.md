@@ -5,7 +5,7 @@ BAtB is a language about beating around the bush.
 The program starts as the seed of a bush, you are given the job of growing this bush to compute. But be careful, each vertex has a 0.01% chance of growing on it's own after each command, so don't let the bush become unruly!
 
 
-| Symbol | Commands                                                         |
+| Symbol | Command                                                          |
 |--------|------------------------------------------------------------------|
 | %      | Trim children                                                    |
 | *      | Add one child to vertex                                          |

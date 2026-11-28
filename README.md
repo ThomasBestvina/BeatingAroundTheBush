@@ -77,7 +77,7 @@ This machine will occasionally fail for inputs of 0, and will iterate through un
 ```
 
 ## Turing Completeness
-It is uncertain whether this language is turing complete, but it is extremely unlikely that it is, mainly because of the randomness.
+Without randomness, it is likely turing complete, without, it is uncertain whether this language is turing complete, but it is extremely unlikely that it is, because in the worst case random scenarios, you likely cannot recover a program.
 
 
  ## Interping BAtB

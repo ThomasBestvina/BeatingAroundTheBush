@@ -9,7 +9,7 @@ The program starts as the seed of a bush, you are given the job of growing this 
 |--------|------------------------------------------------------------------|
 | %      | Trim children                                                    |
 | *      | Add one child to vertex                                          |
-| >      | Select next child (min(c,n)) where c = number of children        |
+| >      | Select next child (clamps at next-most child)                    |
 | <      | Select previous child (max(0,n))                                 |
 | v      | Descend into the selected child, selected child is previous most |
 | ^      | Ascend (selected child is previously visited node)               |

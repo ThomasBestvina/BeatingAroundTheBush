@@ -80,4 +80,5 @@ This machine will occasionally fail for inputs of 0, and will iterate through un
 It is uncertain whether this language is turing complete, but it is extremely unlikely that it is, mainly because of the randomness.
 
 
- 
+ ## Interping BAtB
+ Enter the julia REPL, include src/BeatingAroundTheBush, and use BeatingAroundTheBush.interp("program here")

@@ -70,7 +70,6 @@ The short version is:
 
 
 ## Truth Machine
-I won't put an explanation here, it might be fun to figure out on your own.
 This machine will occasionally fail for inputs of 0, for inputs of 1, it will loop infinitely, but will sometimes print 2, and occasionally 3.
 ```
 #@>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   Input your character, go to child that marks '0'

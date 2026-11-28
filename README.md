@@ -73,9 +73,13 @@ The short version is:
 I won't put an explanation here, it might be fun to figure out on your own.
 This machine will occasionally fail for inputs of 0, for inputs of 1, it will loop infinitely, but will sometimes print 2, and occasionally 3.
 ```
-#@>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-v*^>v{^^}^<v%^
-{%*************************************************@}
+#@>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   Input your character, go to child that marks '0'
+v*^  Mark 0 by adding a child and come back
+>v{^^} We attempt to go to the right, in the case of 1, this is successful, and the child is a leaf,
+in the case of 0 this is not successful and the child is not a leaf we enter the child and check if it is a leaf
+in the case of 1, it is not a leaf, so we skip past to },
+in the case of 0, it is a leaf, so go up two, which goes up twice, and exits the program
+^{%*************************************************@} go back to root, we enter a loop because its not a leaf, remove all children, add 49 children to make a '1', print, we are not a leaf, so we repeat.
 ```
 
 ## Turing Completeness

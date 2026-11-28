@@ -98,17 +98,16 @@ do_command(::Grow, m::Machine) = (push!(m.current.children, Node([], m.current, 
 do_command(::Next, m::Machine) = (m.current.selected = min(length(m.current.children)-1, m.current.selected+1); nothing)
 do_command(::Previous, m::Machine) = (m.current.selected = max(0, m.current.selected-1); nothing)
 function do_command(::Ascend, m::Machine)
+    if m.current.miss > 0
+        m.current.miss -= 1
+    end
+
     if isnothing(m.current.parent)
         m.current = nothing
         return nothing
     end
-    
-    if m.current.miss == 0
-        m.current = m.current.parent
-    else
-        m.current.miss -= 1
-    end
-    
+   
+    m.current = m.current.parent
     nothing
 end
 function do_command(::Descend, m::Machine)
